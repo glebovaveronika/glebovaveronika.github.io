@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env
+.env.*
+*.tsbuildinfo
+next-env.d.ts
+*.log
+.DS_Store
+.idea/
+public/cv/
+public/social/
+public/robots.txt
+public/llms.txt
+public/sitemap.xml
+public/images/thumbs/
