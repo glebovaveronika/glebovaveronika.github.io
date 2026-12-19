@@ -35,7 +35,7 @@ if ! gh api "repos/$repo" --silent 2>/dev/null; then
 fi
 [[ "$(gh api "repos/$repo" --jq .visibility)" == public ]] || fail "Проверьте видимость репозитория в GitHub."
 pages="repos/$repo/pages"
-mode=$(gh api "$pages" --jq .build_type 2>/dev/null || true)
+mode=$(gh api "$pages" --jq .build_type 2>/dev/null) || mode=""
 if [[ -z "$mode" ]]; then
   gh api --method POST "$pages" -f build_type=workflow --silent || true
 elif [[ "$mode" != workflow ]]; then
