@@ -26,6 +26,7 @@ export default class PortfolioDocument extends Document {
     return (
       <Html lang={language}>
         <Head>
+          <meta name="google-site-verification" content="o_nTMVr7OdOXQK-QRp4sSpOacPBcc8z8ROQB-oGF-rg" />
           <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
           <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
           <script dangerouslySetInnerHTML={{ __html: init }} />
